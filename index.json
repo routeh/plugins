@@ -1,7 +1,7 @@
 {
   "feed": 1,
-  "serial": 33,
-  "expires": 1805541234,
+  "serial": 34,
+  "expires": 1805634400,
   "plugins": {
     "awg": [
       {
@@ -36,6 +36,12 @@
             "kernel": "6.12.112~67e205f26d0458c4d12f1fd315216398-r1",
             "blob": "sha256:b2dd22a76491b7a6a3b8ff080ccfc6ceadf4eac8bfd21fa5a2e1db587c3b0f57",
             "size": 728576
+          },
+          {
+            "arch": "aarch64_generic",
+            "kernel": "6.12.122~a239bdf48854e0057928df5473b82f3c-r1",
+            "blob": "sha256:300ca795cd7b5265d0a5a575a465bac2be9418d025cc9d77a88de798876fe45a",
+            "size": 727552
           }
         ]
       },
